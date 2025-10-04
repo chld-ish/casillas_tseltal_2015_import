@@ -1,0 +1,31 @@
+"","trial_type_id","full_phrase","full_phrase_language","point_of_disambiguation","target_side","lab_trial_id","condition","aoi_region_set_id","dataset_id","distractor_id","target_id","vanilla_trial","trial_type_aux_data"
+"1",0,"ila wil, wa, a!","other",3155,"left","LWL1",NA,0,0,0,26,1,NA
+"2",1,"ila wil, si', .. .","other",3155,"right","LWL9",NA,0,0,1,20,1,NA
+"3",2,"ila wil, k'ajk', ya xba jletik!","other",3155,"left","LWL17",NA,0,0,2,8,1,NA
+"4",3,"ila wil, ja', a!","other",3155,"right","LWL2",NA,0,0,3,7,1,NA
+"5",4,"ila wil, mes, a!","other",3155,"left","LWL7",NA,0,0,4,12,1,NA
+"6",5,"ila wil, chenek', ya xba jletik!","other",3155,"right","LWL28",NA,0,0,5,3,1,NA
+"7",6,"ila wil, chojak', a!","other",3155,"left","LWL12",NA,0,0,6,4,1,NA
+"8",7,"ila wil, t'inel, .. .","other",3155,"right","LWL26",NA,0,0,7,21,1,NA
+"9",8,"ila wil, moch, .. .","other",3155,"left","LWL10",NA,0,0,8,14,1,NA
+"10",9,"ila wil, machit, ya xba jletik!","other",3155,"right","LWL8",NA,0,0,9,11,1,NA
+"11",10,"ila wil, tomut, ya xba jletik!","other",3155,"left","LWL3",NA,0,0,10,23,1,NA
+"12",11,"ila wil, mexa, .. .","other",3155,"right","LWL18",NA,0,0,11,13,1,NA
+"13",12,"ila wil, pelota, a!","other",3155,"left","LWL11",NA,0,0,12,19,1,NA
+"14",13,"ila wil, waybal, ya xba jletik!","other",3155,"right","LWL25",NA,0,0,13,27,1,NA
+"15",14,"ila wil, lo'bal, a!","other",3155,"left","LWL27",NA,0,0,14,10,1,NA
+"16",15,"ila wil, tz'i, ya xba jletik!","other",3155,"left","LWL29",NA,0,0,15,24,1,NA
+"17",16,"ila wil, xila, .. .","other",3155,"right","LWL6",NA,0,0,16,29,1,NA
+"18",17,"ila wil, te, .. .","other",3155,"left","LWL24",NA,0,0,17,22,1,NA
+"19",18,"ila wil, na, ya xba jletik!","other",3155,"right","LWL23",NA,0,0,18,16,1,NA
+"20",19,"ila wil, balti, .. .","other",3155,"left","LWL15",NA,0,0,19,0,1,NA
+"21",20,"ila wil, p'in, a!","other",3155,"right","LWL30",NA,0,0,20,18,1,NA
+"22",21,"ila wil, ich, .. .","other",3155,"right","LWL5",NA,0,0,21,5,1,NA
+"23",22,"ila wil, ixim, a!","other",3155,"left","LWL20",NA,0,0,22,6,1,NA
+"24",23,"ila wil, nichim, a!","other",3155,"left","LWL14",NA,0,0,23,17,1,NA
+"25",24,"ila wil, xawin, ya xba jletik!","other",3155,"left","LWL19",NA,0,0,24,28,1,NA
+"26",25,"ila wil, mut, ya xba jletik!","other",3155,"right","LWL16",NA,0,0,25,15,1,NA
+"27",26,"ila wil, bojch, a!","other",3155,"left","LWL22",NA,0,0,26,2,1,NA
+"28",27,"ila wil, baso, ya xba jletik!","other",3155,"right","LWL13",NA,0,0,27,1,1,NA
+"29",28,"ila wil, tzek', a!","other",3155,"right","LWL4",NA,0,0,28,25,1,NA
+"30",29,"ila wil, karo, .. .","other",3155,"right","LWL21",NA,0,0,29,9,1,NA
